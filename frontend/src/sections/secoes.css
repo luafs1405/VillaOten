@@ -336,3 +336,40 @@
 .secao.escura .contato-lista a:hover {
   color: var(--dourado);
 }
+
+/* ---------- Mapa ---------- */
+.mapa-grade {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 2rem;
+  margin-top: 2rem;
+  align-items: stretch;
+}
+
+.mapa-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.mapa-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.mapa-moldura iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: 0;
+  border-radius: 6px;
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .mapa-grade {
+    grid-template-columns: 1fr;
+  }
+}
