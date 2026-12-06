@@ -5,6 +5,9 @@ export const casa = {
   descricao:
     "Escreva aqui um texto curto e acolhedor sobre a casa: o ambiente, a vista, o que torna o lugar especial.",
   linkAirbnb: "COLE-AQUI-O-LINK-DO-SEU-AIRBNB",
+    whatsapp: "5511999999999",
+  instagram: "https://www.instagram.com/SEU-PERFIL",
+  email: "contato@seudominio.com.br",
   capacidade: {
     hospedes: 0,
     quartos: 2,

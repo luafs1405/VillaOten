@@ -1,0 +1,74 @@
+.footer {
+  background: var(--verde);
+  color: white;
+  margin-top: 4rem;
+}
+
+.footer-interno {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 2rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.footer-marca {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-nome {
+  font-family: var(--fonte-titulo);
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.footer-sub {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.45em;
+  color: var(--dourado);
+  margin-top: 0.3rem;
+}
+
+.footer-coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.footer-coluna h3 {
+  color: var(--dourado);
+  font-family: var(--fonte-texto);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+.footer-coluna a {
+  color: white;
+  text-decoration: none;
+  font-weight: 300;
+}
+
+.footer-coluna a:hover {
+  color: var(--dourado);
+}
+
+.footer-direitos {
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 300;
+  padding: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+@media (max-width: 700px) {
+  .footer-interno {
+    grid-template-columns: 1fr;
+  }
+}

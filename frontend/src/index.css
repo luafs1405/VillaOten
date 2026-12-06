@@ -79,3 +79,13 @@ img {
   color: var(--verde);
   font-size: 0.95rem;
 }
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root > main {
+  flex: 1;
+}
