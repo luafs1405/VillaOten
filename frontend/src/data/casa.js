@@ -15,18 +15,21 @@ export const casa = {
   endereco: "Est. dos Leais, Redenção da Serra",
 
   capacidade: {
-    hospedes: 6,
-    quartos: 3,
+    hospedes: 12,
+    quartos: 2,
     camas: 4,
-    banheiros: 2,
+    banheiros: 3,
   },
 
   comodidades: [
     "Wi-fi",
     "Piscina",
     "Churrasqueira",
-    "Lareira",
+    "Lareira externa",
     "Estacionamento",
-    "Aceita pets",
+    "Cozinha completa",
+    "TV",
+    "Ar-condicionado",
+    "Mini Campo de Futebol",
   ],
 };

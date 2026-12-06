@@ -15,7 +15,7 @@ function Header() {
           <a href="#villa">A villa</a>
           <a href="#galeria">Galeria</a>
           <a href="#localizacao">Como chegar</a>
-          <a href="#contato">Contato</a>
+          <a href="#reservas">Reservas</a>
         </nav>
       </div>
     </header>

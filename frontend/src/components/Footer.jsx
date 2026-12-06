@@ -1,4 +1,6 @@
+import { Mail } from "lucide-react";
 import { casa } from "../data/casa";
+import IconeInstagram from "./IconeInstagram";
 import "./Footer.css";
 
 function Footer() {
@@ -12,30 +14,20 @@ function Footer() {
           <span className="footer-sub">{casa.subtitulo}</span>
         </div>
 
-        <nav className="footer-coluna">
-          <h3>Navegue</h3>
-          <a href="#inicio">Início</a>
-          <a href="#villa">A villa</a>
-          <a href="#galeria">Galeria</a>
-          <a href="#localizacao">Como chegar</a>
-          <a href="#contato">Contato</a>
-        </nav>
-
-        <div className="footer-coluna">
-          <h3>Contato</h3>
+        <div className="footer-links">
           <a
-            href={`https://wa.me/${casa.whatsapp}`}
+            className="footer-item"
+            href={casa.instagram}
             target="_blank"
             rel="noreferrer"
+            aria-label="Instagram da Villa Oten"
           >
-            WhatsApp
+            <IconeInstagram size={22} />
+            @villa.oten
           </a>
-          <a href={casa.instagram} target="_blank" rel="noreferrer">
-            Instagram
-          </a>
-          <a href={`mailto:${casa.email}`}>E-mail</a>
-          <a href={casa.linkAirbnb} target="_blank" rel="noreferrer">
-            Reservar no Airbnb
+          <a className="footer-item" href={`mailto:${casa.email}`}>
+            <Mail size={20} />
+            {casa.email}
           </a>
         </div>
       </div>

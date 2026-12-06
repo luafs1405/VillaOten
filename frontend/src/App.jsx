@@ -5,7 +5,7 @@ import Hero from "./sections/Hero";
 import AVilla from "./sections/AVilla";
 import GaleriaSecao from "./sections/GaleriaSecao";
 import Localizacao from "./sections/Localizacao";
-import Contato from "./sections/Contato";
+import Reservas from "./sections/Reservas";
 import "./sections/secoes.css";
 
 function App() {
@@ -17,7 +17,7 @@ function App() {
         <AVilla />
         <GaleriaSecao />
         <Localizacao />
-        <Contato />
+        <Reservas />
       </main>
       <Footer />
       <BotaoWhatsApp />
