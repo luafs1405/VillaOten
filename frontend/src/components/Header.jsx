@@ -1,4 +1,3 @@
-import { Link, NavLink } from "react-router-dom";
 import { casa } from "../data/casa";
 import "./Header.css";
 
@@ -6,16 +5,17 @@ function Header() {
   return (
     <header className="header">
       <div className="header-interno">
-        <Link to="/" className="marca">
+        <a href="#inicio" className="marca">
           <span className="marca-nome">{casa.nome}</span>
           <span className="marca-sub">{casa.subtitulo}</span>
-        </Link>
+        </a>
 
         <nav>
-          <NavLink to="/" end>Início</NavLink>
-          <NavLink to="/a-villa">A villa</NavLink>
-          <NavLink to="/galeria">Galeria</NavLink>
-          <NavLink to="/contato">Contato</NavLink>
+          <a href="#inicio">Início</a>
+          <a href="#villa">A villa</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#localizacao">Como chegar</a>
+          <a href="#contato">Contato</a>
         </nav>
       </div>
     </header>

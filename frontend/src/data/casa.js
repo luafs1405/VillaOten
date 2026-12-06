@@ -3,17 +3,22 @@ export const casa = {
   subtitulo: "Redenção da Serra",
   slogan: "Um lugar para descansar no meio da natureza.",
   descricao:
-    "Escreva aqui um texto curto e acolhedor sobre a casa: o ambiente, a vista, o que torna o lugar especial.",
+    "Escreva aqui um texto curto e acolhedor sobre a villa: o ambiente, a vista, o que torna o lugar especial.",
+
   linkAirbnb: "COLE-AQUI-O-LINK-DO-SEU-AIRBNB",
-    whatsapp: "5511999999999",
-  instagram: "https://www.instagram.com/SEU-PERFIL",
-  email: "contato@seudominio.com.br",
+  whatsapp: "5511999999999",
+  instagram: "https://www.instagram.com/villa.oten",
+  email: "villa.oten@gmail.com",
+  linkWaze: "https://waze.com/ul/h6gze7z36g",
+  endereco: "Est. dos Leais, Redenção da Serra",
+
   capacidade: {
-    hospedes: 0,
-    quartos: 2,
-    camas: 0,
-    banheiros: 0,
+    hospedes: 6,
+    quartos: 3,
+    camas: 4,
+    banheiros: 2,
   },
+
   comodidades: [
     "Wi-fi",
     "Piscina",
