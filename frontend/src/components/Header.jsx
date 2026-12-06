@@ -1,17 +1,23 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { casa } from "../data/casa";
+import "./Header.css";
 
 function Header() {
   return (
-    <header style={{ padding: "1rem", display: "flex", gap: "1rem" }}>
-      <strong>{casa.nome}</strong>
-      <nav style={{ display: "flex", gap: "1rem" }}>
-        <Link to="/">Início</Link>
-        <Link to="/a-villa">A villa</Link>
-        <Link to="/galeria">Galeria</Link>
-        <Link to="/contato">Contato</Link>
+    <header className="header">
+      <div className="header-interno">
+        <Link to="/" className="marca">
+          <span className="marca-nome">{casa.nome}</span>
+          <span className="marca-sub">{casa.subtitulo}</span>
+        </Link>
 
-      </nav>
+        <nav>
+          <NavLink to="/" end>Início</NavLink>
+          <NavLink to="/a-villa">A villa</NavLink>
+          <NavLink to="/galeria">Galeria</NavLink>
+          <NavLink to="/contato">Contato</NavLink>
+        </nav>
+      </div>
     </header>
   );
 }

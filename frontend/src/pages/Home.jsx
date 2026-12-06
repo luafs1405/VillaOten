@@ -8,13 +8,14 @@ function Home() {
         <video
           className="hero-video"
           src="/videos/capa.mp4"
-          poster="/capa.jpg"
+          poster="/capa.png"
           autoPlay
           muted
           loop
           playsInline
         />
         <div className="hero-conteudo">
+          <span className="rotulo">{casa.subtitulo}</span>
           <h1>{casa.nome}</h1>
           <p>{casa.slogan}</p>
           <a

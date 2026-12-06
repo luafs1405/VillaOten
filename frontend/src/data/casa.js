@@ -1,5 +1,6 @@
 export const casa = {
   nome: "Villa Oten",
+  subtitulo: "Redenção da Serra",
   slogan: "Um lugar para descansar no meio da natureza.",
   descricao:
     "Escreva aqui um texto curto e acolhedor sobre a casa: o ambiente, a vista, o que torna o lugar especial.",
