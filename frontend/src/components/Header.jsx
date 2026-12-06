@@ -8,7 +8,9 @@ function Header() {
       <nav style={{ display: "flex", gap: "1rem" }}>
         <Link to="/">Início</Link>
         <Link to="/a-villa">A villa</Link>
+        <Link to="/galeria">Galeria</Link>
         <Link to="/contato">Contato</Link>
+
       </nav>
     </header>
   );

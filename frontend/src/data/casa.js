@@ -1,5 +1,5 @@
 export const casa = {
-  nome: "Casa de Campo",
+  nome: "Villa Oten",
   slogan: "Um lugar para descansar no meio da natureza.",
   descricao:
     "Escreva aqui um texto curto e acolhedor sobre a casa: o ambiente, a vista, o que torna o lugar especial.",
