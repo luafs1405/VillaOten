@@ -1,10 +1,89 @@
+:root {
+  --verde: #094430;
+  --verde-escuro: #06301f;
+  --dourado: #fcc455;
+  --creme: #f7f4ec;
+  --texto: #1f2a24;
+  --fonte-titulo: "Playfair Display", Georgia, serif;
+  --fonte-texto: "Jost", system-ui, sans-serif;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 90px;
+}
+
 body {
-  font-family: system-ui, sans-serif;
-  line-height: 1.5;
+  font-family: var(--fonte-texto);
+  font-weight: 400;
+  line-height: 1.7;
+  background: var(--creme);
+  color: var(--texto);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-titulo);
+  font-weight: 500;
+  color: var(--verde);
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root > main {
+  flex: 1;
+}
+
+.intro {
+  margin-bottom: 1.5rem;
+  max-width: 60ch;
+}
+
+.rotulo {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.4em;
+  font-size: 0.75rem;
+  color: var(--dourado);
+  margin-bottom: 0.75rem;
+}
+
+.lista-chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.lista-chips li {
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--verde);
+  border-radius: 999px;
+  color: var(--verde);
+  font-size: 0.95rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
